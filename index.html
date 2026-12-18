@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0f1420">
+    <meta name="description" content="Catatan kecil dan ucapan Tahun Baru 2027 untuk April Della Lestari.">
+    <title>Untuk April — Tahun Baru 2027</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --night: #0f1420;
+        --deep-night: #090e1a;
+        --charcoal: #161b26;
+        --gold: #e6c27a;
+        --cream: #f4efe6;
+        --ivory: #faf8f5;
+        --muted: #c7c2b9;
+        --line: rgb(244 239 230 / 14%);
+        --serif: Georgia, "Times New Roman", serif;
+        --sans: "Segoe UI", Arial, sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 5rem;
+      }
+
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+        overflow-x: hidden;
+        background: var(--night);
+        color: var(--ivory);
+        font-family: var(--sans);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      button,
+      textarea {
+        font: inherit;
+      }
+
+      button,
+      a {
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      button:focus-visible,
+      a:focus-visible,
+      textarea:focus-visible {
+        outline: 2px solid var(--gold);
+        outline-offset: 3px;
+      }
+
+      #fireworks {
+        position: fixed;
+        z-index: 0;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+      }
+
+      .topbar,
+      main,
+      .bottom-nav,
+      .horizon {
+        position: relative;
+        z-index: 1;
+      }
+
+      .topbar {
+        z-index: 3;
+        top: 0;
+        left: 50%;
+        display: flex;
+        width: min(100%, 540px);
+        align-items: center;
+        justify-content: space-between;
+        padding: max(0.75rem, env(safe-area-inset-top)) 1.25rem 0.75rem;
+        transform: translateX(-50%);
+      }
+
+      .brand {
+        color: var(--gold);
+        font-family: var(--serif);
+        font-size: 1.1rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+      }
+
+      .audio-toggle,
+      .button {
+        display: inline-flex;
+        min-height: 44px;
+        align-items: center;
+        justify-content: center;
+        gap: 0.55rem;
+        border: 1px solid var(--line);
+        border-radius: 0.85rem;
+        cursor: pointer;
+        text-decoration: none;
+        transition: background-color 160ms ease, transform 160ms ease;
+      }
+
+      .audio-toggle {
+        min-width: 76px;
+        padding: 0.6rem 0.9rem;
+        border-radius: 999px;
+        background: var(--charcoal);
+        color: var(--gold);
+        font-size: 0.8rem;
+      }
+
+      .button:active,
+      .audio-toggle:active {
+        transform: scale(0.98);
+      }
+
+      main {
+        width: min(100%, 540px);
+        margin: 0 auto;
+        padding: 5.2rem 1.5rem 8.5rem;
+      }
+
+      .countdown {
+        min-height: 2rem;
+        margin: 0;
+        color: rgb(244 239 230 / 76%);
+        font-size: 0.75rem;
+        letter-spacing: 0.025em;
+        text-align: center;
+      }
+
+      section {
+        scroll-margin-top: 5rem;
+      }
+
+      .opening {
+        display: flex;
+        min-height: min(76svh, 720px);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 2.5rem 0;
+        text-align: center;
+      }
+
+      .eyebrow {
+        margin: 0 0 1rem;
+        color: var(--gold);
+        font-size: 0.7rem;
+        font-weight: 600;
+        letter-spacing: 0.2em;
+      }
+
+      h1,
+      h2,
+      .closing-quote {
+        font-family: var(--serif);
+        font-weight: 400;
+      }
+
+      h1 {
+        max-width: 440px;
+        margin: 0 0 1rem;
+        font-size: clamp(2.2rem, 9vw, 3rem);
+        line-height: 1.16;
+        letter-spacing: -0.035em;
+      }
+
+      .opening-copy {
+        max-width: 340px;
+        margin: 0 0 2rem;
+        color: rgb(244 239 230 / 82%);
+        font-size: 0.95rem;
+        line-height: 1.75;
+      }
+
+      .button-primary {
+        padding: 0.8rem 1.5rem;
+        border-color: transparent;
+        background: var(--gold);
+        color: var(--night);
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+
+      .button-primary:hover {
+        background: #f0d397;
+      }
+
+      .letter-section,
+      .wish-card {
+        border: 1px solid var(--line);
+        border-radius: 1rem;
+        background: rgb(22 27 38 / 94%);
+      }
+
+      .letter-section {
+        padding: clamp(1.25rem, 5vw, 2rem);
+      }
+
+      .date-label {
+        margin: 0 0 0.5rem;
+        color: var(--gold);
+        font-size: 0.7rem;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: clamp(1.45rem, 6vw, 1.8rem);
+        line-height: 1.4;
+      }
+
+      .letter-copy {
+        margin-top: 1.5rem;
+        color: rgb(244 239 230 / 91%);
+        font-size: 1rem;
+        line-height: 1.8;
+      }
+
+      .letter-copy p {
+        margin: 0 0 1.25rem;
+      }
+
+      .letter-copy p:last-child {
+        margin-bottom: 0;
+      }
+
+      .moments-section,
+      .photos-section {
+        padding: 3.25rem 0 0.5rem;
+      }
+
+      .section-heading {
+        max-width: 360px;
+        margin-bottom: 1.25rem;
+      }
+
+      .section-kicker {
+        margin: 0 0 0.45rem;
+        color: var(--gold);
+        font-size: 0.68rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+      }
+
+      .moments-list {
+        display: grid;
+        gap: 0.75rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        counter-reset: moments;
+      }
+
+      .moments-list li {
+        counter-increment: moments;
+        display: grid;
+        grid-template-columns: 2.5rem 1fr;
+        gap: 0.75rem;
+        align-items: start;
+        padding: 1rem;
+        border: 1px solid var(--line);
+        border-radius: 0.9rem;
+        background: rgb(22 27 38 / 82%);
+        color: rgb(244 239 230 / 88%);
+        line-height: 1.65;
+      }
+
+      .moments-list li::before {
+        content: "0" counter(moments);
+        color: var(--gold);
+        font-family: var(--serif);
+        font-size: 0.82rem;
+        letter-spacing: 0.08em;
+      }
+
+      .photo-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.85rem;
+      }
+
+      .polaroid {
+        margin: 0;
+        padding: 0.55rem 0.55rem 0.75rem;
+        border: 1px solid rgb(255 255 255 / 8%);
+        background: #ede7dc;
+        color: #242018;
+        transform: rotate(-1.5deg);
+      }
+
+      .polaroid:nth-child(even) {
+        margin-top: 1rem;
+        transform: rotate(1.5deg);
+      }
+
+      .polaroid:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        width: calc(50% - 0.425rem);
+        justify-self: center;
+      }
+
+      .photo-frame {
+        display: grid;
+        min-height: 145px;
+        place-items: center;
+        overflow: hidden;
+        background:
+          linear-gradient(135deg, rgb(230 194 122 / 16%), transparent),
+          #1a202d;
+      }
+
+      .photo-frame img {
+        display: block;
+        width: 100%;
+        height: 145px;
+        object-fit: cover;
+      }
+
+      .photo-frame img[data-unavailable="true"] {
+        display: none;
+      }
+
+      .photo-placeholder {
+        max-width: 110px;
+        color: rgb(244 239 230 / 58%);
+        font-family: var(--serif);
+        font-size: 0.78rem;
+        line-height: 1.5;
+        text-align: center;
+      }
+
+      .polaroid figcaption {
+        padding-top: 0.55rem;
+        font-family: var(--serif);
+        font-size: 0.78rem;
+        text-align: center;
+      }
+
+      .closing {
+        display: grid;
+        gap: 1.4rem;
+        padding: 3rem 0 1.5rem;
+        text-align: center;
+      }
+
+      .closing-quote {
+        margin: 0;
+        color: var(--cream);
+        font-size: 1.15rem;
+        font-style: italic;
+        line-height: 1.65;
+      }
+
+      .signature {
+        margin: 0;
+        color: var(--gold);
+        font-size: 0.9rem;
+      }
+
+      .tap-hint {
+        justify-self: center;
+        margin: 0;
+        padding: 0.55rem 0.85rem;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: rgb(26 31 44 / 88%);
+        color: rgb(244 239 230 / 85%);
+        font-size: 0.75rem;
+      }
+
+      .wish-card {
+        padding: 1.25rem;
+        text-align: left;
+      }
+
+      .wish-card label {
+        display: block;
+        margin-bottom: 0.85rem;
+        font-family: var(--serif);
+        font-size: 1.25rem;
+      }
+
+      .wish-card textarea {
+        display: block;
+        width: 100%;
+        min-height: 112px;
+        resize: vertical;
+        padding: 0.85rem;
+        border: 1px solid var(--line);
+        border-radius: 0.8rem;
+        background: var(--night);
+        color: var(--ivory);
+        font-size: 0.9rem;
+        line-height: 1.6;
+      }
+
+      .wish-card textarea::placeholder {
+        color: rgb(244 239 230 / 50%);
+      }
+
+      .wish-actions {
+        display: grid;
+        gap: 0.75rem;
+        margin-top: 0.85rem;
+      }
+
+      .button-secondary {
+        padding: 0.75rem 1rem;
+        background: transparent;
+        color: var(--gold);
+      }
+
+      .button-secondary:hover {
+        background: rgb(230 194 122 / 9%);
+      }
+
+      .feedback {
+        min-height: 1.25rem;
+        margin: 0.75rem 0 0;
+        color: var(--gold);
+        font-size: 0.8rem;
+        text-align: center;
+      }
+
+      .feedback[data-error="true"] {
+        color: #ffb4ab;
+      }
+
+      .horizon {
+        position: fixed;
+        z-index: 0;
+        right: 0;
+        bottom: 3.5rem;
+        left: 0;
+        height: 6rem;
+        pointer-events: none;
+        background:
+          radial-gradient(ellipse at 16% 100%, var(--deep-night) 0 15%, transparent 15.5%),
+          radial-gradient(ellipse at 48% 110%, var(--deep-night) 0 27%, transparent 27.5%),
+          radial-gradient(ellipse at 88% 110%, var(--deep-night) 0 22%, transparent 22.5%),
+          linear-gradient(to top, var(--deep-night) 0 27%, transparent 28%);
+        opacity: 0.9;
+      }
+
+      .bottom-nav {
+        position: fixed;
+        z-index: 3;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        display: flex;
+        width: min(100%, 540px);
+        justify-content: space-around;
+        margin: 0 auto;
+        padding: 0.55rem 1.5rem max(0.55rem, env(safe-area-inset-bottom));
+        border: 1px solid var(--line);
+        border-bottom: 0;
+        border-radius: 1rem 1rem 0 0;
+        background: #161b28;
+      }
+
+      .bottom-nav a {
+        display: grid;
+        width: 48px;
+        height: 44px;
+        place-items: center;
+        border-radius: 999px;
+        color: var(--muted);
+        font-size: 1.15rem;
+        text-decoration: none;
+      }
+
+      .bottom-nav a[aria-current="location"] {
+        background: var(--gold);
+        color: var(--night);
+      }
+
+      @media (min-width: 640px) {
+        main {
+          padding-right: 2rem;
+          padding-left: 2rem;
+        }
+
+        .wish-actions {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="fireworks" aria-hidden="true"></canvas>
+    <audio id="lagu" preload="none" loop aria-hidden="true">
+      <source src="audio/lagu.mp3" type="audio/mpeg">
+    </audio>
+
+    <header class="topbar">
+      <a class="brand" href="#pembuka" aria-label="Kembali ke pembuka">2027</a>
+      <button class="audio-toggle" id="audio-toggle" type="button" aria-pressed="false" aria-label="Nyalakan nada latar">
+        <span aria-hidden="true" id="audio-icon">♪</span>
+        <span id="audio-label">Music</span>
+      </button>
+    </header>
+
+    <main>
+      <p class="countdown" id="countdown">Menuju 1 Januari 2027 · 00:00</p>
+
+      <section class="opening" id="pembuka" aria-labelledby="opening-title">
+        <p class="eyebrow">SELAMAT TAHUN BARU</p>
+        <h1 id="opening-title">April Della Lestari</h1>
+        <p class="opening-copy">Sebuah catatan kecil di bawah langit malam yang tenang, sebelum lembaran baru dimulai.</p>
+        <a class="button button-primary" id="open-greeting" href="#ucapan">Buka Ucapan</a>
+      </section>
+
+      <section class="letter-section" id="ucapan" aria-labelledby="letter-title">
+        <p class="date-label">31 DESEMBER 2026</p>
+        <h2 id="letter-title">Selamat Tahun Baru 2027, April.</h2>
+        <div class="letter-copy">
+          <p>Terima kasih sudah bertahan, melangkah, dan bertumbuh sejauh ini sepanjang tahun 2026. Tidak semua hari berjalan mudah, tapi kamu selalu menemukan cara untuk tetap hangat dan tenang di tengah riuhnya keadaan.</p>
+          <p>Di tahun 2027 yang baru ini, semoga hari-harimu dipenuhi langkah yang lebih ringan, tawa yang lebih sering singgah, dan ruang yang cukup untuk beristirahat kapan pun kamu membutuhkannya.</p>
+          <p>Semoga hal-hal baik yang diam-diam kamu doakan menemukan jalannya satu per satu. Tetaplah menjadi dirimu yang tulus dan penuh cahaya.</p>
+        </div>
+      </section>
+
+      <section class="moments-section" id="momen" aria-labelledby="moments-title">
+        <div class="section-heading">
+          <p class="section-kicker">CATATAN SINGKAT · 2026</p>
+          <h2 id="moments-title">Momen yang ingin tetap ada.</h2>
+        </div>
+        <ol class="moments-list">
+          <li>Hari-hari sederhana yang terasa lebih hangat karena bisa berbagi cerita dengamu.</li>
+          <li>Momen bertahan bersama, meski lelah, ragu, dan tidak semua hal berjalan sesuai rencana.</li>
+          <li>Tawa kecil yang datang tiba-tiba dan membuat perjalanan tahun ini terasa ringan.</li>
+          <li>Semua obrolan yang menjadi pengingat bahwa tumbuh tidak harus selalu dilakukan sendirian.</li>
+        </ol>
+      </section>
+
+      <section class="photos-section" id="foto" aria-labelledby="photos-title">
+        <div class="section-heading">
+          <p class="section-kicker">BEBERAPA FRAME · BERSAMA</p>
+          <h2 id="photos-title">Kepingan ingatan 2026.</h2>
+        </div>
+        <div class="photo-grid">
+          <figure class="polaroid">
+            <div class="photo-frame">
+              <img src="foto/1.jpg" alt="Kenangan bersama April — foto pertama" data-fallback>
+              <span class="photo-placeholder" aria-hidden="true">Foto kenangan pertama</span>
+            </div>
+            <figcaption>Momen yang tenang</figcaption>
+          </figure>
+          <figure class="polaroid">
+            <div class="photo-frame">
+              <img src="foto/2.jpg" alt="Kenangan bersama April — foto kedua" data-fallback>
+              <span class="photo-placeholder" aria-hidden="true">Foto kenangan kedua</span>
+            </div>
+            <figcaption>Satu cerita kecil</figcaption>
+          </figure>
+          <figure class="polaroid">
+            <div class="photo-frame">
+              <img src="foto/3.jpg" alt="Kenangan bersama April — foto ketiga" data-fallback>
+              <span class="photo-placeholder" aria-hidden="true">Foto kenangan ketiga</span>
+            </div>
+            <figcaption>Masih ingin lanjut</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="closing" id="harapan" aria-label="Penutup dan harapan">
+        <p class="closing-quote">“Selamat menyambut pagi pertama di tahun 2027 dengan hati yang tenang.”</p>
+        <p class="signature">— Dengan hangat</p>
+        <p class="tap-hint">Ketuk langit malam untuk menyalakan kembang api</p>
+        <div class="wish-card">
+          <label for="wish-input">Harapan 2027</label>
+          <textarea id="wish-input" maxlength="280" placeholder="Tuliskan satu harapan kecilmu untuk tahun 2027 di sini..."></textarea>
+          <div class="wish-actions">
+            <button class="button button-primary" id="save-wish" type="button">Simpan Harapan</button>
+            <button class="button button-secondary" id="replay-fireworks" type="button">Ulangi Kembang Api</button>
+            <button class="button button-secondary" id="download-wish" type="button">Unduh Kartu Harapan</button>
+          </div>
+          <p class="feedback" id="wish-feedback" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <div class="horizon" aria-hidden="true"></div>
+    <nav class="bottom-nav" aria-label="Navigasi halaman">
+      <a href="#pembuka" aria-label="Pembuka" aria-current="location">✦</a>
+      <a href="#ucapan" aria-label="Isi ucapan">✉</a>
+      <a href="#momen" aria-label="Momen 2026">◷</a>
+      <a href="#foto" aria-label="Foto kenangan">▧</a>
+      <a href="#harapan" aria-label="Harapan 2027">✎</a>
+    </nav>
+
+    <script>
+      (() => {
+        const canvas = document.querySelector("#fireworks");
+        const context = canvas.getContext("2d");
+        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const colors = ["#e6c27a", "#ffdfa1", "#f4efe6", "#faf8f5"];
+        let width = 0;
+        let height = 0;
+        let stars = [];
+        let particles = [];
+
+        document.querySelectorAll("[data-fallback]").forEach((image) => {
+          image.addEventListener("error", () => {
+            image.dataset.unavailable = "true";
+          });
+        });
+
+        function resizeCanvas() {
+          const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth;
+          height = window.innerHeight;
+          canvas.width = Math.round(width * pixelRatio);
+          canvas.height = Math.round(height * pixelRatio);
+          context.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
+          stars = Array.from({ length: Math.min(80, Math.floor(width / 5)) }, () => ({
+            x: Math.random() * width,
+            y: Math.random() * height * 0.84,
+            radius: Math.random() * 1.1 + 0.35,
+            alpha: Math.random() * 0.5 + 0.2
+          }));
+        }
+
+        function createFirework(x, y, count) {
+          if (reducedMotion) return;
+          const available = Math.max(0, 360 - particles.length);
+          const particleCount = Math.min(count, available);
+          for (let index = 0; index < particleCount; index += 1) {
+            const angle = (Math.PI * 2 * index) / particleCount + (Math.random() - 0.5) * 0.12;
+            const speed = Math.random() * 2.8 + 0.8;
+            particles.push({
+              x,
+              y,
+              previousX: x,
+              previousY: y,
+              velocityX: Math.cos(angle) * speed,
+              velocityY: Math.sin(angle) * speed,
+              alpha: 1,
+              decay: Math.random() * 0.012 + 0.009,
+              color: colors[Math.floor(Math.random() * colors.length)],
+              size: Math.random() * 1.4 + 0.7
+            });
+          }
+        }
+
+        function animate() {
+          context.clearRect(0, 0, width, height);
+          for (const star of stars) {
+            context.beginPath();
+            context.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
+            context.fillStyle = `rgba(244, 239, 230, ${star.alpha})`;
+            context.fill();
+          }
+
+          for (let index = particles.length - 1; index >= 0; index -= 1) {
+            const particle = particles[index];
+            particle.previousX = particle.x;
+            particle.previousY = particle.y;
+            particle.x += particle.velocityX;
+            particle.y += particle.velocityY;
+            particle.velocityY += 0.025;
+            particle.velocityX *= 0.985;
+            particle.alpha -= particle.decay;
+
+            if (particle.alpha <= 0) {
+              particles.splice(index, 1);
+              continue;
+            }
+
+            context.beginPath();
+            context.moveTo(particle.previousX, particle.previousY);
+            context.lineTo(particle.x, particle.y);
+            context.strokeStyle = particle.color;
+            context.globalAlpha = particle.alpha;
+            context.lineWidth = particle.size;
+            context.stroke();
+          }
+
+          context.globalAlpha = 1;
+          if (!reducedMotion) window.requestAnimationFrame(animate);
+        }
+
+        resizeCanvas();
+        animate();
+        window.addEventListener("resize", () => {
+          resizeCanvas();
+          if (reducedMotion) animate();
+        }, { passive: true });
+
+        if (!reducedMotion) {
+          window.setTimeout(() => createFirework(width * 0.25, height * 0.27, 38), 350);
+          window.setTimeout(() => createFirework(width * 0.75, height * 0.2, 42), 900);
+          window.setInterval(() => {
+            if (document.visibilityState === "visible") {
+              createFirework(width * (0.2 + Math.random() * 0.6), height * (0.12 + Math.random() * 0.38), 34);
+            }
+          }, 3200);
+
+          document.addEventListener("pointerdown", (event) => {
+            if (event.target.closest("button, a, textarea, label")) return;
+            createFirework(event.clientX, event.clientY, 48);
+          });
+        }
+
+        document.querySelector("#replay-fireworks").addEventListener("click", () => {
+          createFirework(width * 0.28, height * 0.28, 48);
+          window.setTimeout(() => createFirework(width * 0.72, height * 0.22, 48), 240);
+          window.setTimeout(() => createFirework(width * 0.5, height * 0.32, 54), 480);
+        });
+
+        const targetDate = Date.UTC(2026, 11, 31, 17, 0, 0);
+        const countdown = document.querySelector("#countdown");
+
+        function updateCountdown() {
+          const remaining = targetDate - Date.now();
+          if (remaining <= 0) {
+            countdown.textContent = "Selamat datang di tahun 2027";
+            return;
+          }
+          const totalSeconds = Math.floor(remaining / 1000);
+          const days = Math.floor(totalSeconds / 86400);
+          const hours = Math.floor((totalSeconds % 86400) / 3600);
+          const minutes = Math.floor((totalSeconds % 3600) / 60);
+          const seconds = totalSeconds % 60;
+          countdown.textContent = `Menuju 1 Januari 2027 · ${days} hari ${String(hours).padStart(2, "0")} jam ${String(minutes).padStart(2, "0")} menit ${String(seconds).padStart(2, "0")} detik`;
+        }
+
+        updateCountdown();
+        window.setInterval(updateCountdown, 1000);
+
+        const audioButton = document.querySelector("#audio-toggle");
+        const audioLabel = document.querySelector("#audio-label");
+        const audioIcon = document.querySelector("#audio-icon");
+        const lagu = document.querySelector("#lagu");
+        let audioContext = null;
+        let audioTimer = null;
+        let usingAudioFile = false;
+        let noteIndex = 0;
+        const notes = [261.63, 329.63, 392, 329.63, 293.66, 349.23, 392, 349.23];
+
+        function playNote(frequency) {
+          const oscillator = audioContext.createOscillator();
+          const gain = audioContext.createGain();
+          const now = audioContext.currentTime;
+          oscillator.type = "sine";
+          oscillator.frequency.setValueAtTime(frequency, now);
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.exponentialRampToValueAtTime(0.025, now + 0.18);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + 2.1);
+          oscillator.connect(gain);
+          gain.connect(audioContext.destination);
+          oscillator.start(now);
+          oscillator.stop(now + 2.2);
+        }
+
+        function stopAudio() {
+          if (audioTimer !== null) window.clearInterval(audioTimer);
+          audioTimer = null;
+          if (!lagu.paused) lagu.pause();
+          lagu.currentTime = 0;
+          usingAudioFile = false;
+          if (audioContext && audioContext.state !== "closed") {
+            audioContext.close();
+            audioContext = null;
+          }
+          audioButton.setAttribute("aria-pressed", "false");
+          audioButton.setAttribute("aria-label", "Nyalakan nada latar");
+          audioLabel.textContent = "Nada";
+          audioIcon.textContent = "♪";
+        }
+
+        async function startAudio() {
+          try {
+            await lagu.play();
+            usingAudioFile = true;
+            audioButton.setAttribute("aria-pressed", "true");
+            audioButton.setAttribute("aria-label", "Matikan lagu latar");
+            audioLabel.textContent = "Jeda";
+            audioIcon.textContent = "Ⅱ";
+            return;
+          } catch (error) {
+            usingAudioFile = false;
+          }
+
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (!AudioContextClass) {
+            throw new Error("Browser ini belum mendukung nada latar.");
+          }
+          audioContext = new AudioContextClass();
+          await audioContext.resume();
+          noteIndex = 0;
+          playNote(notes[noteIndex]);
+          audioTimer = window.setInterval(() => {
+            noteIndex = (noteIndex + 1) % notes.length;
+            playNote(notes[noteIndex]);
+          }, 1800);
+          audioButton.setAttribute("aria-pressed", "true");
+          audioButton.setAttribute("aria-label", "Matikan nada latar");
+          audioLabel.textContent = "Jeda";
+          audioIcon.textContent = "Ⅱ";
+        }
+
+        audioButton.addEventListener("click", async () => {
+          if (audioContext || usingAudioFile) {
+            stopAudio();
+            return;
+          }
+          try {
+            await startAudio();
+          } catch (error) {
+            stopAudio();
+            audioLabel.textContent = "Tidak tersedia";
+            audioButton.setAttribute("aria-label", "Nada latar tidak tersedia");
+            console.error("Nada latar gagal diputar:", error);
+          }
+        });
+
+        document.querySelector("#open-greeting").addEventListener("click", async () => {
+          if (audioContext || usingAudioFile) return;
+          try {
+            await startAudio();
+          } catch (error) {
+            stopAudio();
+            audioLabel.textContent = "Tidak tersedia";
+            audioButton.setAttribute("aria-label", "Nada latar tidak tersedia");
+            console.error("Nada latar gagal diputar:", error);
+          }
+        });
+
+        const wishInput = document.querySelector("#wish-input");
+        const feedback = document.querySelector("#wish-feedback");
+        const storageKey = "harapan_2027_april";
+
+        try {
+          wishInput.value = window.localStorage.getItem(storageKey) || "";
+        } catch (error) {
+          feedback.textContent = "Penyimpanan lokal tidak tersedia di browser ini.";
+          feedback.dataset.error = "true";
+          console.error("Harapan tersimpan tidak dapat dibaca:", error);
+        }
+
+        document.querySelector("#save-wish").addEventListener("click", () => {
+          const wish = wishInput.value.trim();
+          feedback.dataset.error = "false";
+          if (!wish) {
+            feedback.textContent = "Tulis harapanmu terlebih dahulu.";
+            feedback.dataset.error = "true";
+            wishInput.focus();
+            return;
+          }
+          try {
+            window.localStorage.setItem(storageKey, wish);
+            feedback.textContent = "Harapanmu tersimpan di perangkat ini.";
+            createFirework(width * 0.5, height * 0.35, 44);
+          } catch (error) {
+            feedback.textContent = "Harapan belum dapat disimpan. Coba lagi di browser ini.";
+            feedback.dataset.error = "true";
+            console.error("Harapan tidak dapat disimpan:", error);
+          }
+        });
+
+        document.querySelector("#download-wish").addEventListener("click", () => {
+          const wish = wishInput.value.trim();
+          feedback.dataset.error = "false";
+          if (!wish) {
+            feedback.textContent = "Tulis harapanmu sebelum membuat kartu.";
+            feedback.dataset.error = "true";
+            wishInput.focus();
+            return;
+          }
+
+          const card = document.createElement("canvas");
+          card.width = 1080;
+          card.height = 1080;
+          const cardContext = card.getContext("2d");
+          cardContext.fillStyle = "#0f1420";
+          cardContext.fillRect(0, 0, card.width, card.height);
+          cardContext.strokeStyle = "rgba(230,194,122,0.35)";
+          cardContext.lineWidth = 4;
+          cardContext.strokeRect(74, 74, 932, 932);
+
+          cardContext.fillStyle = "#e6c27a";
+          cardContext.font = "600 34px Georgia";
+          cardContext.textAlign = "center";
+          cardContext.fillText("HARAPAN 2027", 540, 190);
+
+          cardContext.fillStyle = "#f4efe6";
+          cardContext.font = "48px Georgia";
+          const words = wish.split(/\s+/);
+          const lines = [];
+          let line = "";
+          for (const word of words) {
+            const testLine = line ? `${line} ${word}` : word;
+            if (cardContext.measureText(testLine).width > 760) {
+              lines.push(line);
+              line = word;
+            } else {
+              line = testLine;
+            }
+          }
+          if (line) lines.push(line);
+
+          const lineHeight = 68;
+          const startY = Math.max(370, 470 - ((lines.length - 1) * lineHeight) / 2);
+          lines.slice(0, 8).forEach((text, index) => {
+            cardContext.fillText(`“${index === 0 ? text : text}”`, 540, startY + index * lineHeight);
+          });
+
+          cardContext.fillStyle = "#c7c2b9";
+          cardContext.font = "30px Segoe UI";
+          cardContext.fillText("-April Della Lestari-", 540, 910);
+
+          const link = document.createElement("a");
+          link.download = "harapan-april-2027.png";
+          link.href = card.toDataURL("image/png");
+          link.click();
+          feedback.textContent = "Kartu harapan berhasil diunduh.";
+          createFirework(width * 0.5, height * 0.35, 44);
+        });
+
+        const navLinks = [...document.querySelectorAll(".bottom-nav a")];
+        const sections = ["pembuka", "ucapan", "momen", "foto", "harapan"].map((id) => document.getElementById(id));
+        const observer = new IntersectionObserver((entries) => {
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            for (const link of navLinks) {
+              if (link.hash === `#${entry.target.id}`) {
+                link.setAttribute("aria-current", "location");
+              } else {
+                link.removeAttribute("aria-current");
+              }
+            }
+          }
+        }, { rootMargin: "-35% 0px -50% 0px" });
+        sections.forEach((section) => observer.observe(section));
+      })();
+    </script>
+  </body>
+</html>
